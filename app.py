@@ -39,7 +39,10 @@ def load_model():
             if output is None:
                 raise RuntimeError("Model download failed.")
 
-    return tf.keras.models.load_model(MODEL_PATH)
+    return tf.keras.models.load_model(
+    MODEL_PATH,
+    compile=False
+)
 
 
 st.title("🐾 Animals-10 Classification")
